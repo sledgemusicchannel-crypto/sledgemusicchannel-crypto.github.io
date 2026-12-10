@@ -14,11 +14,3 @@
     }
   }
 ]
-```[span_2](start_span)[span_2](end_span)
-
-### Quick Checklist After Updating `assetlinks.json`
-* **Save to GitHub Pages:** Update `.well-known/assetlinks.json` in your `sledgemusicchannel-crypto.github.io` repository and confirm `[https://sledgemusicchannel-crypto.github.io/.well-known/assetlinks.json](https://sledgemusicchannel-crypto.github.io/.well-known/assetlinks.json)` loads with the updated JSON[span_3](start_span)[span_3](end_span)[span_4](start_span)[span_4](end_span)[span_5](start_span)[span_5](end_span).
-* **Fresh Reinstall from Internal Testing:** Uninstall **VibePulsePro** from your phone and reinstall it from your Google Play internal testing link so Android and Chrome re-check the updated file[span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span).
-* **Launch Full-Screen:** Open **VibePulsePro** from your app drawer (without the browser URL bar at the top) before testing **Buy with Google Play**[span_8](start_span)[span_8](end_span)[span_9](start_span)[span_9](end_span).
-
-http://googleusercontent.com/lmdx_content/IPPvGWCnALjEIHiJoyyZoVXrnoDqceKajIPYzxNrGeAAHQBPQkLmPTZLcEeeuyzGGnonnisbRZZMzMUtmkTswlctowubJEVighOIwhQcAPohsNclvJczDWQZFWwsqXPUiZEoXDfpIxYViknjwGOCNfDMqYDDGYvMlvwZVpxTGnVwJWyvHImpHArtJKjYOfjHicNlESeIdmAZAAocyIRdqMqpWXpGeKewhMRQTpTvjYqJwLMDjknGWRXWWshKtpMSlDKuGXSKxGNVgIupbKBSYiTRWHSrOSBYaIvWJIBPfVmBjoDSYpdsyNSqYGUQfwxcOYqVqiWEmKMTZDOiIdNnxXDFnybRaqqXVixaEgKcuclUurXwgHGCIBMTgUDJbPNEFtbRRWbtfkiHwxJdyHvLdLMMP272210
