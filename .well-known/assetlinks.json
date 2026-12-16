@@ -13,5 +13,19 @@
         "C1:F2:C5:1A:A4:CE:A7:2E:B3:8C:8B:4C:53:BA:88:0C:B8:A8:9E:1C:F9:D3:91:6A:B6:CB:84:EF:17:B9:EF:43"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.apexmobility.apexnews",
+      "sha256_cert_fingerprints": [
+        "F0:46:66:56:3F:95:74:B1:1C:E6:55:D6:B1:6C:A5:4B:69:44:D6:64:78:E1:92:5B:EC:CC:26:C7:BF:C8:4C:28",
+        "0C:0B:B8:B6:C6:F7:E1:9C:66:C6:2A:EC:CC:12:16:B6:24:7C:17:49:FD:33:F0:86:B7:8D:EC:8F:19:CE:A7:7B",
+        "88:31:9A:CD:D8:3D:F8:12:B3:9E:1E:3E:54:D4:FF:B6:C6:FB:06:11:BE:8C:4D:41:14:F4:9B:4C:32:2D:DE:B3"
+      ]
+    }
   }
 ]
