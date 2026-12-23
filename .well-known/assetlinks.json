@@ -36,7 +36,8 @@
       "namespace": "android_app",
       "package_name": "com.apexmobility.worldspeedtraffic",
       "sha256_cert_fingerprints": [
-        "A0:BD:A3:FF:78:96:FA:A4:CE:67:73:25:C8:37:F2:29:2C:E7:97:93:96:2F:3B:3E:62:0A:29:C0:69:7E:C7:6F"
+        "A0:BD:A3:FF:78:96:FA:A4:CE:67:73:25:C8:37:F2:29:2C:E7:97:93:96:2F:3B:3E:62:0A:29:C0:69:7E:C7:6F",
+        "5F:72:3C:7C:DC:D9:15:E1:C9:C8:F3:1F:7F:1D:35:41:A2:3F:6D:58:18:53:3C:06:13:ED:F7:5E:56:0A:0B:49"
       ]
     }
   }
