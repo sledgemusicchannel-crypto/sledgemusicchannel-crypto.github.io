@@ -27,5 +27,17 @@
         "88:31:9A:CD:D8:3D:F8:12:B3:9E:1E:3E:54:D4:FF:B6:C6:FB:06:11:BE:8C:4D:41:14:F4:9B:4C:32:2D:DE:B3"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.apexmobility.worldspeedtraffic",
+      "sha256_cert_fingerprints": [
+        "A0:BD:A3:FF:78:96:FA:A4:CE:67:73:25:C8:37:F2:29:2C:E7:97:93:96:2F:3B:3E:62:0A:29:C0:69:7E:C7:6F"
+      ]
+    }
   }
 ]
